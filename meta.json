@@ -1,0 +1,23 @@
+{
+  "repo": "alteryx-designer-advanced-analytics-complete-suite",
+  "product": "Alteryx Designer Advanced Analytics Complete Suite",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "alteryx-designer-analytics",
+    "alteryx-designer",
+    "how-to-install-alteryx-designer",
+    "how-to-setup-alteryx-designer",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "alteryx-analytics",
+    "alteryx-designer-advanced"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Alteryx Designer Advanced Analytics Complete Suite"
+}
